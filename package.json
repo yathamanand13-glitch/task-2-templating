@@ -1,0 +1,17 @@
+{
+  "name": "task-2-templating",
+  "version": "1.0.0",
+  "description": "Task 2 Internship Project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "Akhila",
+  "license": "ISC",
+  "dependencies": {
+    "handlebars": "^4.7.8",
+    "vite": "^8.0.2"
+  }
+}

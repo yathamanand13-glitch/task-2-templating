@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Top bar */
+.topbar {
+    text-align: center;
+    color: white;
+    padding: 30px 10px;
+}
+
+.topbar h2 {
+    margin: 0;
+}
+
+.topbar p {
+    margin: 5px 0 0;
+    opacity: 0.9;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #2C3E50;
+}
+
+h2 {
+    color: #6C5CE7;
+}
+
+.apple{
+    color:#f1f2f6;
+}
+
+.mango{
+    color:#f1f2f6;
+}
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #666;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+/* Code block */
+pre {
+    background: #f1f2f6;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+/* Highlight card */
+.highlight {
+    background: #6C5CE7;
+    color: white;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
